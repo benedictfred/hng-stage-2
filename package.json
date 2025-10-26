@@ -4,6 +4,7 @@
   "description": "Hng Internship Stage Two Project",
   "main": "index.js",
   "scripts": {
+    "postinstall": "prisma generate --no-engine",
     "build": "tsc",
     "start": "node dist/index.js",
     "dev": "nodemon src/index.ts"
@@ -20,7 +21,9 @@
   "type": "commonjs",
   "dependencies": {
     "@prisma/client": "^6.18.0",
+    "@prisma/extension-accelerate": "^2.0.2",
     "axios": "^1.12.2",
+    "canvas": "^3.0.0-rc3",
     "dotenv": "^17.2.3",
     "express": "^5.1.0",
     "prisma": "^6.18.0"
